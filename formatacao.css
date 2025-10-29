@@ -1,0 +1,139 @@
+body {
+    background-color: #e4ebf0;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    color: #8ab3cf;
+    text-align: center;
+    background-color: #bdd1de;
+    border-radius: 15px;
+    padding: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+h1:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+p {
+    color: #4180ab;
+    margin: 20px 0 0 0;
+    font-size: 18px;
+}
+
+h2 {
+    text-align: center;
+    color: #4180ab;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+#sobre-mim,
+#hobbies-teste,
+#filmes-teste,
+#curiosidades-teste {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin: 20px;
+    padding: 50px 20px;
+}
+
+#minha-foto {
+    display: block;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 0 auto 30px auto;
+    border: 5px solid #bdd1de;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.grid-curiosidades,
+.grid-filmes,
+.grid-hobbies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.curiosidade i,
+.hobbies i {
+    font-size: 40px;
+    color: #4180ab;
+    margin-bottom: 15px;
+}
+
+.curiosidade,
+.hobbies {
+    background-color: #bdd1de;
+    color: #4180ab;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.curiosidade h2,
+.hobbies h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.curiosidade:hover,
+.hobbies:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.filmes {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    text-align: center;
+}
+
+.filmes img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.filmes h2 {
+    font-size: 18px;
+    margin: 15px;
+    color: #4180ab;
+}
+
+.filmes:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.info-pessoal {
+    font-size: 18px;
+    color: #333;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    line-height: 1.7;
+}
